@@ -1,5 +1,5 @@
 """
-BestyAI — NYC Airbnb World Cup 2026 Pricing Model
+NYC Airbnb World Cup 2026 Pricing Model
 ==================================================
 This script takes three snapshots of NYC Airbnb listings data (May 2025(Baseline price),
 September 2025(US Open), and April 2026(current)), plus a calendar
@@ -49,7 +49,7 @@ warnings.filterwarnings("ignore")
 pd.set_option("display.float_format", "{:.2f}".format)
 
 # ── Folder paths ──────────────────────────────────────────────────────────────
-RAW  = Path(".") #file folder is BestyAI_proj
+RAW  = Path(".") #current wd
 PROC = Path("processed")
 PROC.mkdir(parents=True, exist_ok=True)
 
@@ -486,7 +486,7 @@ print(summary.to_string())
 print("\n✅  Proximity tier summary printed.")
 
 
-# ── Save to BestyAI_proj/processed/ ───────────────────────────────────────────────────#
+# ── Save to Current_workingdir/processed/ ───────────────────────────────────────────────────#
 #   listings_clean.csv          — main output: one row per current listing with all features + WC price tiers + risk flag
 #   listings_all_snapshots.csv  — all three snapshots stacked (for trend EDA)
 #   calendar_wc_signals.csv     — calendar-derived demand signals per listing
