@@ -1,6 +1,6 @@
 # NYC Airbnb World Cup 2026 Pricing Model
 
-A data-driven pricing recommendation tool for NYC-area Airbnb hosts ahead of the 2026 FIFA World Cup. Built using real listing snapshots from Inside Airbnb, calendar availability data, and surge multipliers anchored to AirDNA's Super Bowl STR research.
+A data-driven pricing recommendation tool for NYC-area Airbnb hosts ahead of the 2026 FIFA World Cup. Built using real listing snapshots from Inside Airbnb, calendar availability data, and surge multipliers anchored to AirDNA's Super Bowl STR research. (ALL FINDINGS CAN BE FOUND UNDER listings_clean.csv; For more info on how to run the code and download the correct files for the script, read the How To Run below)
 
 ---
 
