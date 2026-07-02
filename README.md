@@ -17,7 +17,7 @@ pip install pandas numpy geopy
 ### File Structure
 
 Place all raw data files directly inside your project folder:
-BestyAI_proj/
+proj_folder/
 │
 ├── wc_pricing.py
 ├── listings_may2025.csv
@@ -36,7 +36,7 @@ Open your terminal / PowerShell inside the project folder and run:
 python wc_pricing.py
 ```
 
-The script will take approximately **5–10 minutes** to run in full — the distance calculations alone take ~60 seconds per snapshot. Four output files will be saved to `BestyAI_proj/processed/` when complete.
+The script will take approximately **5–10 minutes** to run in full — the distance calculations alone take ~60 seconds per snapshot. Four output files will be saved to `proj_folder/processed/` when complete.
 
 ### Output Files
 
